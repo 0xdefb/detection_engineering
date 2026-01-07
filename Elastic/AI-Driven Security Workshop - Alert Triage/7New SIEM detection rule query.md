@@ -1,0 +1,5 @@
+We want to be able to detect insider threat activity like this specific example from happening again in future. Let's use AI to help use define the query that can then be taken and applied to our SIEM Detection Rules in Elastic.
+
+1.  In the Alert Summary Conversation, copy/paste the following prompt: `Give me the Elastic KQL to find events that contain "bigpharma" in the url.original or email.from address or email.to.address and filters on user.notice_given: true”` [![Screenshot 2024-10-09 at 4.22.46 PM.png](../../../_resources/Screenshot_202024-10-09_20at_204-1.png)](https://play.instruqt.com/assets/tracks/9qyvfmh9jhrs/bfa0454a3cec2c49c5b0d6375edd221b/assets/Screenshot%202024-10-09%20at%204.22.46%E2%80%AFPM.png)
+
+We could now take this KQL Query and add it to a detection rule if we wanted or a Saved Search.
